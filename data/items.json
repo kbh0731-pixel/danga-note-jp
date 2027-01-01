@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "service_name": "単価くらべノート",
+    "subtitle": "同じ量で比べて、本当に安い方だけ。",
+    "updated_at": "2027-01-01T21:45:00+09:00",
+    "updated_label": "2027-01-01 21:45（JST）",
+    "image_notice": "※ 商品画像はイメージです。実際の商品のパッケージ・デザインとは異なる場合があります。",
+    "price_rule": "単価は「商品価格＋送料」（税込）を内容量でわり算して計算しました。送料無料の表示がある出品は送料0円、送料の記載がある出品は加算しています。定期おトク便・クーポン・ポイント還元は含みません。Amazon.co.jp の送料は、商品ページに無料配送（FREE delivery）の記載を確認できたものだけを0円とし、確認できないものは送料別として扱っています。",
+    "disclaimer": "※ 価格は確認時点（2027-01-01 21時台 JST）の目安です。価格・在庫・送料は変わることがあります。ご購入前に販売ページで最新の価格と条件をご確認ください。当サイトは比較時点で安い方を示すもので、価格の安さを保証するものではありません。",
+    "affiliate_status": "アフィリエイト参加予定・購入リンク準備中",
+    "pr_notice": "当サイトはアフィリエイト広告（PR）を含む予定の比較ページです。",
+    "affiliate_note": "現在は提携前のため、購入リンクは準備中です。表示しているリンクは価格確認に使った公開ページ（Amazon.co.jp／楽天市場）へのリンクです。",
+    "disclosure": "当サイトはアフィリエイトプログラム（Amazonアソシエイト・楽天アフィリエイト・iHerb・AliExpress等）に参加予定です。適格販売により収入を得る場合があります。",
+    "sources": "価格の出典：Amazon.co.jp の商品ページ（各カードの「詳細」にあるリンク）、楽天市場の検索結果ページ（送料無料・または送料込みの表示）、価格.com の集計ページ。確認日時は 2027-01-01（JST）。"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "すべて"
+    },
+    {
+      "id": "drink",
+      "label": "水・飲料"
+    },
+    {
+      "id": "care",
+      "label": "日用品・洗剤"
+    },
+    {
+      "id": "kitchen",
+      "label": "食品・主食"
+    }
+  ],
+  "items": [
+    {
+      "id": "irohasu-2l-8",
+      "category": "drink",
+      "title": "い・ろ・は・す 天然水 ラベルレス 2L×8本",
+      "short": "いろはす 2L×8本",
+      "image": "images/water.webp",
+      "total": 16000,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "い・ろ・は・す（I LOHAS）天然水 ラベルレス 2L PET×8本（Amazon.co.jp限定）",
+        "price": 1152,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B08TV9VDR7",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。定期おトク便 1,094円は比較から除外。1本あたり144円表示。"
+      },
+      "rakuten": {
+        "name": "い・ろ・は・す 天然水 PET ラベルレス（2000ml×8本入）",
+        "price": 1123,
+        "shipping": 0,
+        "shop": "楽天24エクスプレス",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%81%84%E3%83%BB%E3%82%8D%E3%83%BB%E3%81%AF%E3%83%BB%E3%81%99%20%E3%83%A9%E3%83%99%E3%83%AB%E3%83%AC%E3%82%B9%202L%208%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された出品。140円/本（8本）表示。楽天24 ヘルスケア館 1,530円（送料無料）、楽天24 ドリンク館 1,578円（送料無料）なども確認。"
+      }
+    },
+    {
+      "id": "wilkinson-500-24",
+      "category": "drink",
+      "title": "ウィルキンソン タンサン 500ml×24本",
+      "short": "炭酸水 500ml×24本",
+      "image": "images/cider.webp",
+      "total": 12000,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "アサヒ飲料 ウィルキンソン タンサン 500mlペットボトル×24本",
+        "price": 2163,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B01CNBT7NY",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1本あたり90円表示。定期おトク便 2,055円は除外。"
+      },
+      "rakuten": {
+        "name": "ウィルキンソン タンサン（500ml×24本入）",
+        "price": 2099,
+        "shipping": 0,
+        "shop": "楽天24 ヘルスケア館",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%BD%E3%83%B3%20%E3%82%BF%E3%83%B3%E3%82%B5%E3%83%B3%20500ml%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。87.5円/本（24本）表示。楽天24 ドリンク館 2,299円、楽天24 2,654円など。48本まとめ買い（1本あたり76.7円など）は容量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "elleair-tissue-5",
+      "category": "care",
+      "title": "エリエール コットンフィールティシュー 150組（300枚）×5箱",
+      "short": "ボックスティッシュ 5箱",
+      "image": "images/tissue.webp",
+      "total": 1500,
+      "unit_base": "mai",
+      "unit_size": 100,
+      "unit_label": "100枚あたり",
+      "amazon": {
+        "name": "エリエール ボックスティッシュ コットンフィール 150組（300枚）×5箱",
+        "price": 519,
+        "shipping": 0,
+        "shop": "Amazon.co.jp",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B0C6XRF5DJ",
+        "source_note": "Ships from Amazon・在庫あり（税込）。ページに「FREE delivery」表示。150組＝300枚×5箱＝1,500枚で計算。"
+      },
+      "rakuten": {
+        "name": "エリエール ティッシュ コットンフィール 150組×5箱 パルプ100%",
+        "price": 949,
+        "shipping": 0,
+        "shop": "Mori Base",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AA%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%20150%E7%B5%84%205%E7%AE%B1/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一仕様の出品。楽天24エクスプレス 572円＋送料740円＝1,312円、ヤマダ電機 572円＋送料550円＝1,122円、楽天24 572円＋550円＝1,122円。"
+      }
+    },
+    {
+      "id": "kyukyutto-1250",
+      "category": "care",
+      "title": "キュキュット クリア除菌 緑茶の香り つめかえ用 1250ml",
+      "short": "食器用洗剤 1250ml",
+      "image": "images/dishsoap.webp",
+      "total": 1250,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "キュキュット 食器用洗剤 クリア除菌 緑茶の香り つめかえ用 1250ml",
+        "price": 573,
+        "shipping": 0,
+        "shop": "Amazon.co.jp",
+        "checked_at": "2027-01-01 21:00",
+        "source_url": "https://www.amazon.co.jp/dp/B0HGB43GKS",
+        "source_note": "価格.com 集計の Amazon.co.jp 価格 573円（税込・在庫あり）。同じ商品の2本セット（ASIN B0HGB43GKS）は 1,146円・Ships from Amazon・在庫あり・「FREE delivery」表示で、1本あたり573円。"
+      },
+      "rakuten": {
+        "name": "キュキュット 食器用洗剤 クリア除菌 緑茶の香り 詰替え用 1250ml",
+        "price": 737,
+        "shipping": 0,
+        "shop": "hanamaru01楽天市場店",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%A5%E3%82%AD%E3%83%A5%E3%83%83%E3%83%88%20%E3%82%AF%E3%83%AA%E3%82%A2%E9%99%A4%E8%8F%8C%20%E7%B7%91%E8%8C%B6%201250ml/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された出品。生活雑貨めも 747円（送料無料）、楽天24 939円＋送料770円＝1,709円、楽天24エクスプレス 721円＋送料740円＝1,461円など。"
+      }
+    },
+    {
+      "id": "ariel-1910",
+      "category": "care",
+      "title": "アリエールジェル つめかえ用 超ウルトラジャンボサイズ 1.91kg",
+      "short": "洗濯洗剤 1.91kg",
+      "image": "images/laundry.webp",
+      "total": 1910,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "P&G アリエールジェル つめかえ用 超ウルトラジャンボサイズ 1.91kg",
+        "price": 1950,
+        "shipping": null,
+        "shop": "Amazon.co.jp",
+        "checked_at": "2027-01-01 21:00",
+        "source_url": "https://kakaku.com/item/K0001637019/",
+        "source_note": "価格.com 集計の Amazon.co.jp 価格 1,950円（税込・在庫あり）。Amazon商品ページ側の送料表示を今回は確認できなかったため、送料は0円にせず送料別として計算しています。"
+      },
+      "rakuten": {
+        "name": "アリエール 洗濯洗剤 液体 詰め替え 1.91kg 漂白剤級の洗浄力［大容量］",
+        "price": 2843,
+        "shipping": 0,
+        "shop": "花丸本舗楽天市場店",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%AA%E3%82%A8%E3%83%BC%E3%83%AB%E3%82%B8%E3%82%A7%E3%83%AB%20%E8%B6%85%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%201.91kg/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）。価格.com の楽天市場 最低価格も 2,843円。1.4kg（ウルトラジャンボ）など別容量は比較から除外。"
+      }
+    },
+    {
+      "id": "saran-wrap-3",
+      "category": "care",
+      "title": "サランラップ 22cm×50m 3本パック",
+      "short": "ラップ 22cm×50m×3本",
+      "image": "images/wrap.webp",
+      "total": 150,
+      "unit_base": "m",
+      "unit_size": 1,
+      "unit_label": "1mあたり",
+      "amazon": {
+        "name": "旭化成 サランラップ 22cm×50m 3本パック（おまけ付）",
+        "price": 1704,
+        "shipping": 0,
+        "shop": "Amazon.co.jp",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B079MF4VG2",
+        "source_note": "Ships from Amazon・在庫あり（税込）。ページに「FREE delivery」表示。1本あたり568円、総長150mで計算。"
+      },
+      "rakuten": {
+        "name": "サランラップ 22cm×50m 3本セット",
+        "price": 1881,
+        "shipping": 770,
+        "shop": "楽天24",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A9%E3%83%B3%E3%83%A9%E3%83%83%E3%83%97%2022cm%2050m/",
+        "source_note": "楽天24 1,881円＋送料770円＝2,651円（3本セット）。同じ楽天24の6本セット 3,200円（送料無料・1本533円）や30本ケース 10,890円（送料無料・1本363円）は本数が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "cupnoodle-20",
+      "category": "kitchen",
+      "title": "日清 カップヌードル 78g×20食",
+      "short": "カップヌードル 20食",
+      "image": "images/ramen.webp",
+      "total": 20,
+      "unit_base": "ko",
+      "unit_size": 1,
+      "unit_label": "1個あたり",
+      "amazon": {
+        "name": "日清食品 カップヌードル 78g×20食（しょうゆ味）",
+        "price": 3232,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B002P67WY4",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込・14%OFF表示）。ページに「FREE delivery」表示。1食あたり162円表示。定期おトク便 3,070円は除外。"
+      },
+      "rakuten": {
+        "name": "カップヌードル レギュラー しょうゆ 78g×20個",
+        "price": 3700,
+        "shipping": 0,
+        "shop": "テック商店",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%2078g%2020%E5%80%8B/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。サケコレ 3,880円、まねきやねっと 3,980円、楽天24 4,182円。"
+      }
+    },
+    {
+      "id": "sato-rice-20",
+      "category": "kitchen",
+      "title": "サトウのごはん 新潟県産コシヒカリ 200g×20食",
+      "short": "パックごはん 20食",
+      "image": "images/rice.webp",
+      "total": 20,
+      "unit_base": "ko",
+      "unit_size": 1,
+      "unit_label": "1個あたり",
+      "amazon": {
+        "name": "サトウ食品 サトウのごはん 新潟県産コシヒカリ 200g×20個",
+        "price": 4305,
+        "shipping": 0,
+        "shop": "Amazon.co.jp",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B000KJFUB0",
+        "source_note": "Ships from Amazon・在庫あり（税込）。1食あたり215円表示。ページの「FREE delivery」表示を確認。"
+      },
+      "rakuten": {
+        "name": "サトウのごはん 新潟県産コシヒカリ 200g 20食（5食×4パック）",
+        "price": 4570,
+        "shipping": 0,
+        "shop": "ぱーそなるたのめーる",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%88%E3%82%A6%E3%81%AE%E3%81%94%E3%81%AF%E3%82%93%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E7%94%A3%E3%82%B3%E3%82%B7%E3%83%92%E3%82%AB%E3%83%AA%20200g%2020%E5%80%8B/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）。お得に選べるフードショップ 4,648円、リカマン 4,700円、楽天24 4,979円。40食 8,390円（210円/食・送料無料）は数量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "elleair-toilet-12",
+      "category": "care",
+      "title": "エリエール トイレットティシュー ダブル 30m×12ロール",
+      "short": "トイレットペーパー 12ロール",
+      "image": "images/toilet.webp",
+      "total": 360,
+      "unit_base": "m",
+      "unit_size": 10,
+      "unit_label": "10mあたり",
+      "amazon": {
+        "name": "大王製紙 エリエール トイレットペーパー 30m×12ロール（ダブル・香り付き）",
+        "price": 1272,
+        "shipping": 0,
+        "shop": "スグクル（Delivered by Amazon）",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B001HLBY10",
+        "source_note": "Amazon発送（Delivered by Amazon）・在庫あり（税込・8%OFF表示）。ページに「FREE delivery」表示。1ロールあたり106円表示。30m×12ロール＝360mで計算。"
+      },
+      "rakuten": {
+        "name": "大王製紙 エリエール トイレットティシュー ダブル 30m×12ロール",
+        "price": 700,
+        "shipping": 660,
+        "shop": "ベイシア電器 楽天市場店",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AA%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%83%88%E3%82%A4%E3%83%AC%E3%83%83%E3%83%88%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A5%E3%83%BC%20%E3%83%80%E3%83%96%E3%83%AB%2030m%2012%E3%83%AD%E3%83%BC%E3%83%AB/",
+        "source_note": "700円＋送料660円＝1,360円（58.4円/ロール表示）。Bサプライズ 700円＋660円＝1,360円。ぱーそなるたのめーる 72ロール 4,072円（送料無料）、サンドラッグ 72ロール 4,380円はロール数が違うため比較から除外。"
+      }
+    }
+  ]
+}

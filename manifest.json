@@ -1,0 +1,26 @@
+{
+  "name": "単価くらべノート — Amazon vs 楽天",
+  "short_name": "単価くらべ",
+  "description": "Amazon.co.jp と楽天市場の日用品・食品を同じ量（100ml・100g・1m・1枚・1個）に換算して比べる単価ノート。価格は確認時点の参考価格です。",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f8",
+  "theme_color": "#161f33",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

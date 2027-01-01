@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#161f33">
+  <meta name="description" content="Amazon.co.jp と楽天市場の日用品・食品を同じ量（100ml・100g・1m・1枚・1個）に換算して比べる単価ノート。価格は確認時点の参考価格です。">
+  <title>単価くらべノート — Amazon vs 楽天</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-row">
+      <a class="brand" href="#top" aria-label="単価くらべノート ホーム">
+        <span class="logo" aria-hidden="true">¥</span>
+        <span class="brand-text">
+          <strong>単価くらべノート</strong>
+          <span class="tagline">同じ量で比べて、本当に安い方だけ。</span>
+        </span>
+      </a>
+      <span class="updated" id="updated">読み込み中…</span>
+    </div>
+    <nav class="chips" id="chips" role="tablist" aria-label="カテゴリーでしぼりこむ"></nav>
+  </header>
+
+  <div class="app" id="top">
+    <section class="pr-banner" id="pr-banner" aria-label="アフィリエイト（PR）表記">
+      <span class="pr-mark" aria-hidden="true">PR</span>
+      <span class="pr-text" id="pr-notice">当サイトはアフィリエイト広告（PR）を含む予定の比較ページです。</span>
+    </section>
+
+    <section class="search-widget" id="search-widget" aria-label="検索ヘルパー">
+      <p class="widget-label"><span class="widget-dot" aria-hidden="true"></span>商品名をコピーして Amazon・楽天 で検索</p>
+      <div class="widget-frame">
+        <div class="widget-placeholder">
+          <p class="wp-title">PR・公式検索ウィジェットは提携後に設置予定</p>
+          <p class="wp-sub">いまは各商品の「商品名をコピー」を押して、Amazon または 楽天市場 の検索窓にはりつけてください。</p>
+        </div>
+      </div>
+      <p class="widget-disclosure" id="widget-disclosure">当サイトはアフィリエイトプログラムに参加予定です。適格販売により収入を得る場合があります。現在は提携前のため、購入リンクは準備中です。</p>
+    </section>
+
+    <main>
+      <section class="best" id="best" aria-label="今日の節約トップ3"></section>
+      <section class="stats" id="stats" aria-live="polite"></section>
+      <section class="list" id="cards" aria-live="polite"></section>
+      <p class="rule" id="rule"></p>
+    </main>
+
+    <footer class="foot">
+      <p class="disclosure" id="disclosure"></p>
+      <p class="disclaimer" id="disclaimer"></p>
+      <p class="affiliate-note" id="affiliate-note"></p>
+      <p class="source" id="sources"></p>
+      <p class="image-notice" id="image-notice">※ 商品画像はイメージです。</p>
+      <p class="copyright">© 2027 単価くらべノート（仮称）・日本円（¥）表示</p>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
