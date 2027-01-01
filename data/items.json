@@ -2,10 +2,10 @@
   "meta": {
     "service_name": "単価くらべノート",
     "subtitle": "同じ量で比べて、本当に安い方だけ。",
-    "updated_at": "2027-01-01T21:45:00+09:00",
-    "updated_label": "2027-01-01 21:45（JST）",
+    "updated_at": "2027-01-01T21:52:00+09:00",
+    "updated_label": "2027-01-01 21:52（JST）",
     "image_notice": "※ 商品画像はイメージです。実際の商品のパッケージ・デザインとは異なる場合があります。",
-    "price_rule": "単価は「商品価格＋送料」（税込）を内容量でわり算して計算しました。送料無料の表示がある出品は送料0円、送料の記載がある出品は加算しています。定期おトク便・クーポン・ポイント還元は含みません。Amazon.co.jp の送料は、商品ページに無料配送（FREE delivery）の記載を確認できたものだけを0円とし、確認できないものは送料別として扱っています。",
+    "price_rule": "単価は「商品価格＋送料」（税込）を内容量でわり算して計算しました。送料無料の表示がある出品は送料0円、送料の記載がある出品は加算しています。定期おトク便・クーポン・ポイント還元は含みません。Amazon.co.jp の送料は、商品ページに無料配送（FREE delivery）の記載を確認できたものだけを0円とし、確認できないものは送料別として扱っています。 送料が確認できない出品や、容量・仕様が異なる出品は比較対象から外しています。",
     "disclaimer": "※ 価格は確認時点（2027-01-01 21時台 JST）の目安です。価格・在庫・送料は変わることがあります。ご購入前に販売ページで最新の価格と条件をご確認ください。当サイトは比較時点で安い方を示すもので、価格の安さを保証するものではありません。",
     "affiliate_status": "アフィリエイト参加予定・購入リンク準備中",
     "pr_notice": "当サイトはアフィリエイト広告（PR）を含む予定の比較ページです。",
@@ -88,6 +88,180 @@
         "checked_at": "2027-01-01 21:20",
         "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%BD%E3%83%B3%20%E3%82%BF%E3%83%B3%E3%82%B5%E3%83%B3%20500ml%2024%E6%9C%AC/",
         "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。87.5円/本（24本）表示。楽天24 ドリンク館 2,299円、楽天24 2,654円など。48本まとめ買い（1本あたり76.7円など）は容量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "suntory-water-550-24",
+      "category": "drink",
+      "title": "サントリー天然水 ラベルレス 550ml×24本",
+      "short": "天然水 550ml×24本",
+      "image": "images/suntorywater.webp",
+      "total": 13200,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "サントリー 天然水 ラベルレス ナチュラルミネラルウォーター 550ml×24本",
+        "price": 2255,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B09GB1LDMS",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1本あたり94円表示。定期おトク便 2,142円・通常のラベルあり天然水は比較から除外。"
+      },
+      "rakuten": {
+        "name": "サントリー 天然水 ラベルレス（550ml×24本入）",
+        "price": 2581,
+        "shipping": 0,
+        "shop": "楽天24 ドリンク館",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E5%A4%A9%E7%84%B6%E6%B0%B4%20%E3%83%A9%E3%83%99%E3%83%AB%E3%83%AC%E3%82%B9%20550ml%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。108円/本表示。楽天24エクスプレス 2,620円、楽天24 ヘルスケア館 2,441円＋送料770円＝3,211円、楽天24 2,560円（イズミックワールド）など。ラベルあり天然水 2,380円は仕様が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "cola-zero-350-24",
+      "category": "drink",
+      "title": "コカ・コーラ ゼロ 350ml PET×24本",
+      "short": "コーラゼロ 350ml×24本",
+      "image": "images/colazero.webp",
+      "total": 8400,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "コカ・コーラ ゼロ 350ml PET×24本",
+        "price": 2006,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B08JQ9PQSY",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1本あたり84円表示。定期おトク便 1,906円・350ml缶24本・ラベルレス版は別仕様として比較から除外。"
+      },
+      "rakuten": {
+        "name": "コカ・コーラ ゼロ（350ml×24本入）",
+        "price": 2116,
+        "shipping": 0,
+        "shop": "楽天24 ヘルスケア館",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B3%E3%82%AB%E3%83%BB%E3%82%B3%E3%83%BC%E3%83%A9%20%E3%82%BC%E3%83%AD%20350ml%20PET%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量のPETボトル出品。88.2円/本表示。楽天24 ドリンク館 2,160円、コカ・コーラ ゼロ ラベルレス 2,136円は別仕様。缶（350ml×24缶）・ゼロカフェインは仕様が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "mugicha-600-24",
+      "category": "drink",
+      "title": "伊藤園 健康ミネラルむぎ茶 ラベルレス 600ml×24本",
+      "short": "むぎ茶 600ml×24本",
+      "image": "images/mugicha.webp",
+      "total": 14400,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "伊藤園 健康ミネラルむぎ茶 ラベルレス 600ml×24本",
+        "price": 2278,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B097P614RN",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1本あたり95円表示。定期おトク便 2,164円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "伊藤園 ラベルレス 健康ミネラルむぎ茶（600ml×24本入）",
+        "price": 2379,
+        "shipping": 0,
+        "shop": "楽天24 ヘルスケア館",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E4%BC%8A%E8%97%A4%E5%9C%92%20%E5%81%A5%E5%BA%B7%E3%83%9F%E3%83%8D%E3%83%A9%E3%83%AB%E3%82%80%E3%81%8E%E8%8C%B6%20%E3%83%A9%E3%83%99%E3%83%AB%E3%83%AC%E3%82%B9%20600ml%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。99.2円/本表示。楽天24 ドリンク館 2,468円、楽天24 ヘルスケア館 2,379円。ラベルあり版・麦茶以外のお茶は仕様が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "jurokucha-660-24",
+      "category": "drink",
+      "title": "アサヒ 十六茶 660ml×24本",
+      "short": "十六茶 660ml×24本",
+      "image": "images/jurokucha.webp",
+      "total": 15840,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "アサヒ 十六茶 660ml×24本（カフェインゼロ）",
+        "price": 2418,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B0DZFPV94S",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1本あたり101円表示。定期おトク便 2,297円は比較から除外。ラベルレス版（別ASIN）は配送先条件で価格表示を確認できなかったため採用していません。"
+      },
+      "rakuten": {
+        "name": "アサヒ 十六茶（660ml×24本入）",
+        "price": 2522,
+        "shipping": 0,
+        "shop": "楽天24 ヘルスケア館",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%82%B5%E3%83%92%20%E5%8D%81%E5%85%AD%E8%8C%B6%20660ml%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。105円/本表示。楽天24 ドリンク館 2,525円、リカーBOSS 2,498円。ラベルレス版 2,199円、ぎゅっと濃い十六茶・十六茶麦茶は別仕様のため比較から除外。"
+      }
+    },
+    {
+      "id": "gogo-no-kocha-500-24",
+      "category": "drink",
+      "title": "キリン 午後の紅茶 おいしい無糖 ラベルレス 500ml×24本",
+      "short": "午後の紅茶 無糖 500ml×24本",
+      "image": "images/afternoontea.webp",
+      "total": 12000,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "キリン 午後の紅茶 おいしい無糖 ラベルレス 500ml×24本",
+        "price": 2530,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B09VC9GY4J",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1本あたり105円表示。定期おトク便 2,404円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "午後の紅茶 おいしい無糖 ラベルレス ペットボトル（500ml×24本入）",
+        "price": 2504,
+        "shipping": 0,
+        "shop": "楽天24 ドリンク館",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%AA%E3%83%B3%20%E5%8D%88%E5%BE%8C%E3%81%AE%E7%B4%85%E8%8C%B6%20%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E7%84%A1%E7%B3%96%20%E3%83%A9%E3%83%99%E3%83%AB%E3%83%AC%E3%82%B9%20500ml%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。104円/本表示。楽天24 ヘルスケア館 2,700円、通常ラベル版 2,633円は別仕様。48本セットは数量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "pocari-500-24",
+      "category": "drink",
+      "title": "大塚製薬 ポカリスエット 500ml×24本",
+      "short": "ポカリスエット 500ml×24本",
+      "image": "images/pocari.webp",
+      "total": 12000,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "大塚製薬 ポカリスエット 500ml×24本（ケース販売）",
+        "price": 2809,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B000K82WFI",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込・36%OFF表示）。ページに「FREE delivery」表示。1本あたり117円表示。ポカリスエット イオンウォーターは別商品のため比較から除外。"
+      },
+      "rakuten": {
+        "name": "大塚製薬 ポカリスエット 500ml ペットボトル 24本（1ケース）",
+        "price": 3361,
+        "shipping": 0,
+        "shop": "FELICITY Beer&Water",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9D%E3%82%AB%E3%83%AA%E3%82%B9%E3%82%A8%E3%83%83%E3%83%88%20500ml%2024%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。140円/本表示。FELICITY Health&Beauty 3,361円、お酒の専門店リカマン 3,362円、楽天24 ヘルスケア館 3,521円、楽天24 ドリンク館 3,622円。ポカリスエット イオンウォーターは別商品のため比較から除外。"
       }
     },
     {
@@ -207,6 +381,122 @@
       }
     },
     {
+      "id": "elleair-toilet-12",
+      "category": "care",
+      "title": "エリエール トイレットティシュー ダブル 30m×12ロール",
+      "short": "トイレットペーパー 12ロール",
+      "image": "images/toilet.webp",
+      "total": 360,
+      "unit_base": "m",
+      "unit_size": 10,
+      "unit_label": "10mあたり",
+      "amazon": {
+        "name": "大王製紙 エリエール トイレットペーパー 30m×12ロール（ダブル・香り付き）",
+        "price": 1272,
+        "shipping": 0,
+        "shop": "スグクル（Delivered by Amazon）",
+        "checked_at": "2027-01-01 21:30",
+        "source_url": "https://www.amazon.co.jp/dp/B001HLBY10",
+        "source_note": "Amazon発送（Delivered by Amazon）・在庫あり（税込・8%OFF表示）。ページに「FREE delivery」表示。1ロールあたり106円表示。30m×12ロール＝360mで計算。"
+      },
+      "rakuten": {
+        "name": "大王製紙 エリエール トイレットティシュー ダブル 30m×12ロール",
+        "price": 700,
+        "shipping": 660,
+        "shop": "ベイシア電器 楽天市場店",
+        "checked_at": "2027-01-01 21:20",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AA%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%83%88%E3%82%A4%E3%83%AC%E3%83%83%E3%83%88%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A5%E3%83%BC%20%E3%83%80%E3%83%96%E3%83%AB%2030m%2012%E3%83%AD%E3%83%BC%E3%83%AB/",
+        "source_note": "700円＋送料660円＝1,360円（58.4円/ロール表示）。Bサプライズ 700円＋660円＝1,360円。ぱーそなるたのめーる 72ロール 4,072円（送料無料）、サンドラッグ 72ロール 4,380円はロール数が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "bold-gelball-31",
+      "category": "care",
+      "title": "P&G ボールド ジェルボール本体 詰め替え 31個（フレッシュサボンの香り）",
+      "short": "ジェルボール 31個",
+      "image": "images/gelball.webp",
+      "total": 31,
+      "unit_base": "ko",
+      "unit_size": 1,
+      "unit_label": "1個あたり",
+      "amazon": {
+        "name": "P&G ボールド ジェルボール本体 柔軟剤入り（Amazon.co.jp限定）31個 フレッシュサボンの香り 詰め替え",
+        "price": 1483,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B0DSJ62847",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1個あたり48円表示。定期おトク便 1,335円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "ボールド ジェルボール 柔軟剤入り 31個 フレッシュサボンの香り 詰め替え",
+        "price": 2360,
+        "shipping": 0,
+        "shop": "ユナイテッドショップ",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%89%20%E3%82%B8%E3%82%A7%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%AB%2031%E5%80%8B/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、同じ「柔軟剤入り 31個 フレッシュサボンの香り」表示の出品のうち安く表示されたもの（ユナイテッドショップ 2,360円、シオカゼ商店 2,360円、ショップひまわり 2,580円）。「爽やかおひさまとフレッシュサボン」1,962円は別シリーズ（4in1）のため比較から除外。"
+      }
+    },
+    {
+      "id": "clinica-130-3",
+      "category": "care",
+      "title": "ライオン クリニカアドバンテージ ハミガキ クールミント 130g×3本",
+      "short": "クリニカ 130g×3本",
+      "image": "images/toothpaste.webp",
+      "total": 390,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "クリニカ アドバンテージ ハミガキ クールミント 130g×3本＋フロス1本おまけ",
+        "price": 1120,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B09X9V96PY",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。130g×3本＋フロス1本のおまけ付き。定期おトク便 1,008円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "クリニカ アドバンテージ ハミガキ クールミント 130g×3本セット",
+        "price": 1349,
+        "shipping": 0,
+        "shop": "SUGAR TIME",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%AA%E3%83%8B%E3%82%AB%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B8%20130g%203%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、クールミント 130g×3本のいちばん安く表示された出品。モックストア 1,548円、ケンコウlife 1,580円、楽天24 1,322円＋送料770円＝2,092円。ソフトミント 1,360円、＋ホワイトニング 1,154円は別仕様のため比較から除外。"
+      }
+    },
+    {
+      "id": "ziploc-m100",
+      "category": "care",
+      "title": "旭化成 ジップロック フリーザーバッグ M 100枚（大容量）",
+      "short": "ジップロック M 100枚",
+      "image": "images/ziploc.webp",
+      "total": 100,
+      "unit_base": "ea",
+      "unit_size": 1,
+      "unit_label": "1枚あたり",
+      "amazon": {
+        "name": "旭化成 ジップロック フリーザーバッグ M 100枚（大容量）",
+        "price": 1685,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B0FR9RFRCS",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1枚あたり16.9円。定期おトク便 1,516円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "大容量 ジップロック フリーザーバッグM100枚入",
+        "price": 2143,
+        "shipping": 0,
+        "shop": "BADASAI",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B8%E3%83%83%E3%83%97%E3%83%AD%E3%83%83%E3%82%AF%20%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%90%E3%83%83%E3%82%B0%20M%20100%E6%9E%9A/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、同一容量（旭化成 ジップロック M 100枚）のうち安く表示された出品。actonlineshop 2,231円、OSDマーケット 3,280円。業務用120枚 1,766円＋送料550円は枚数違い、他社のダブルジッパー100枚 861円は別商品のため比較から除外。"
+      }
+    },
+    {
       "id": "cupnoodle-20",
       "category": "kitchen",
       "title": "日清 カップヌードル 78g×20食",
@@ -265,32 +555,177 @@
       }
     },
     {
-      "id": "elleair-toilet-12",
-      "category": "care",
-      "title": "エリエール トイレットティシュー ダブル 30m×12ロール",
-      "short": "トイレットペーパー 12ロール",
-      "image": "images/toilet.webp",
-      "total": 360,
-      "unit_base": "m",
-      "unit_size": 10,
-      "unit_label": "10mあたり",
+      "id": "cupnoodle-seafood-20",
+      "category": "kitchen",
+      "title": "日清 カップヌードル シーフードヌードル 75g×20個",
+      "short": "シーフードヌードル 20個",
+      "image": "images/seafood.webp",
+      "total": 20,
+      "unit_base": "ko",
+      "unit_size": 1,
+      "unit_label": "1個あたり",
       "amazon": {
-        "name": "大王製紙 エリエール トイレットペーパー 30m×12ロール（ダブル・香り付き）",
-        "price": 1272,
+        "name": "日清食品 カップヌードル シーフードヌードル 75g×20個",
+        "price": 3657,
         "shipping": 0,
-        "shop": "スグクル（Delivered by Amazon）",
-        "checked_at": "2027-01-01 21:30",
-        "source_url": "https://www.amazon.co.jp/dp/B001HLBY10",
-        "source_note": "Amazon発送（Delivered by Amazon）・在庫あり（税込・8%OFF表示）。ページに「FREE delivery」表示。1ロールあたり106円表示。30m×12ロール＝360mで計算。"
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B002P67WZI",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1個あたり183円表示。定期おトク便 3,474円は比較から除外。"
       },
       "rakuten": {
-        "name": "大王製紙 エリエール トイレットティシュー ダブル 30m×12ロール",
-        "price": 700,
-        "shipping": 660,
-        "shop": "ベイシア電器 楽天市場店",
-        "checked_at": "2027-01-01 21:20",
-        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AA%E3%82%A8%E3%83%BC%E3%83%AB%20%E3%83%88%E3%82%A4%E3%83%AC%E3%83%83%E3%83%88%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A5%E3%83%BC%20%E3%83%80%E3%83%96%E3%83%AB%2030m%2012%E3%83%AD%E3%83%BC%E3%83%AB/",
-        "source_note": "700円＋送料660円＝1,360円（58.4円/ロール表示）。Bサプライズ 700円＋660円＝1,360円。ぱーそなるたのめーる 72ロール 4,072円（送料無料）、サンドラッグ 72ロール 4,380円はロール数が違うため比較から除外。"
+        "name": "日清食品 カップヌードル シーフードヌードル 75g×20個 1ケース",
+        "price": 3840,
+        "shipping": 0,
+        "shop": "サケコレ",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AB%E3%83%83%E3%83%97%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB%20%E3%82%B7%E3%83%BC%E3%83%95%E3%83%BC%E3%83%89%2075g%2020%E5%80%8B/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。クイックファクトリー 4,047円、楽天24 4,392円、大楠屋ストア 4,047円。賞味期限が近い訳あり品（1,680円〜）は仕様が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "donbei-kitsune-12",
+      "category": "kitchen",
+      "title": "日清のどん兵衛 きつねうどん（東）96g×12食",
+      "short": "どん兵衛 きつね 12食",
+      "image": "images/donbei.webp",
+      "total": 12,
+      "unit_base": "ko",
+      "unit_size": 1,
+      "unit_label": "1個あたり",
+      "amazon": {
+        "name": "日清食品 日清のどん兵衛 きつねうどん（東）96g×12食",
+        "price": 2582,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B004768V22",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込・21%OFF表示）。ページに「FREE delivery」表示。1食あたり215円表示。定期おトク便 2,324円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "日清のどん兵衛 きつねうどん［東］96g×12個 1ケース",
+        "price": 2600,
+        "shipping": 0,
+        "shop": "TIGTIG 楽天市場店",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A9%E3%82%93%E5%85%B5%E8%A1%9B%20%E3%81%8D%E3%81%A4%E3%81%AD%E3%81%86%E3%81%A9%E3%82%93%2096g%2012%E9%A3%9F/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。楽天24 2,846円＋送料770円＝3,616円、YKsakai 3,456円、ぱーそなるたのめーる 3,648円。西日本向け・アソート品は別仕様のため比較から除外。"
+      }
+    },
+    {
+      "id": "ajinomoto-400",
+      "category": "kitchen",
+      "title": "味の素 うま味調味料 400g袋",
+      "short": "味の素 400g袋",
+      "image": "images/ajinomoto.webp",
+      "total": 400,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "味の素 うま味調味料「味の素」400g袋",
+        "price": 1278,
+        "shipping": 0,
+        "shop": "Amazon.co.jp（Ships from Amazon）",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B0CWTPW9HY",
+        "source_note": "Ships from Amazon・在庫あり（税込・9%OFF表示）。ページに「FREE delivery」表示。"
+      },
+      "rakuten": {
+        "name": "味の素 袋 400g",
+        "price": 1265,
+        "shipping": 0,
+        "shop": "紀州和歌山てんこもり",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E5%91%B3%E3%81%AE%E7%B4%A0%20400g%20%E8%A2%8B/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。楽天24エクスプレス 1,594円、花丸良品堂 1,728円、Dream Store78 1,747円、MISONOYA 1,934円、楽天24 1,566円＋送料770円＝2,336円。8個セットなどは数量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "canola-oil-1000-2",
+      "category": "kitchen",
+      "title": "日清オイリオ 日清キャノーラ油 1000g×2本",
+      "short": "キャノーラ油 1000g×2本",
+      "image": "images/canolaoil.webp",
+      "total": 2000,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "日清オイリオ 日清キャノーラ油 1000g×2本",
+        "price": 1354,
+        "shipping": 0,
+        "shop": "オールネット（出品者発送）",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B01A52B5OC",
+        "source_note": "在庫あり（税込）。ページに「FREE delivery」表示（オールネット・出品者発送）。1000g×2本セット。単品1本は別出品のため比較から除外。"
+      },
+      "rakuten": {
+        "name": "日清オイリオ 日清キャノーラ油 1000g×2個",
+        "price": 1207,
+        "shipping": 0,
+        "shop": "ショップ泉嘉",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E6%97%A5%E6%B8%85%E3%82%AD%E3%83%A3%E3%83%8E%E3%83%BC%E3%83%A9%E6%B2%B9%201000g%202%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。AMURO express 1,331円、ベイシア楽天市場店 2,068円、ルミナスエイト 1,830円、楽天24 1,483円＋送料770円＝2,253円。8本・16本セットは数量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "seachicken-70-4",
+      "category": "kitchen",
+      "title": "はごろもフーズ シーチキン Lフレーク 70g×4缶",
+      "short": "シーチキン 70g×4缶",
+      "image": "images/seachicken.webp",
+      "total": 280,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "はごろもフーズ シーチキン Lフレーク 70g×4缶",
+        "price": 658,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B00GU6ME48",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込・32%OFF表示）。ページに「FREE delivery」表示。70g×4缶。定期おトク便 592円は比較から除外。"
+      },
+      "rakuten": {
+        "name": "はごろもフーズ シーチキン Lフレーク 70g 4缶セット",
+        "price": 1390,
+        "shipping": 0,
+        "shop": "SG Line 楽天市場店",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%81%E3%82%AD%E3%83%B3%20L%E3%83%95%E3%83%AC%E3%83%BC%E3%82%AF%2070g%204%E7%BC%B6/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、同一4缶セットのうちいちばん安く表示された出品。同じ出品の2個 2,280円・3個 2,998円などは数量が違うため比較から除外。オイル不使用品 1,058円＋送料770円は別商品。"
+      }
+    },
+    {
+      "id": "spam-lesssalt-340-6",
+      "category": "kitchen",
+      "title": "ホーメル スパム 減塩 340g×6缶",
+      "short": "スパム減塩 340g×6缶",
+      "image": "images/spam.webp",
+      "total": 2040,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "ホーメル スパム 減塩（レスソルト）340g×6缶セット",
+        "price": 4080,
+        "shipping": 0,
+        "shop": "大城BigCastle商店（Ships from Amazon）",
+        "checked_at": "2027-01-01 21:45",
+        "source_url": "https://www.amazon.co.jp/dp/B09CMG59W8",
+        "source_note": "Ships from Amazon・在庫あり（税込・8%OFF表示）。ページに「FREE delivery」表示。1缶あたり680円表示。12缶・24缶セットは数量が違うため比較から除外。"
+      },
+      "rakuten": {
+        "name": "ホーメル スパム ランチョンミート レスソルト 340g×6個",
+        "price": 3996,
+        "shipping": 0,
+        "shop": "Smile Spoon 楽天市場店",
+        "checked_at": "2027-01-01 21:40",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%83%91%E3%83%A0%20%E6%B8%9B%E5%A1%A9%20340g%206%E7%BC%B6/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。1個あたり666円表示。泡盛通販泡盛商店 4,100円、沖縄お土産通販かまどおばぁの店 4,100円、ベイシア 6,800円。9缶・12缶・24缶セットは数量が違うため比較から除外。"
       }
     }
   ]

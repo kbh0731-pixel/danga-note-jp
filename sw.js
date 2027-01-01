@@ -1,9 +1,13 @@
-// オフラインでも最後に取得したデータを表示するための最小サービスワーカー（単価くらべノート 日本版 v1）
-var CACHE = "tanka-kurabe-jp-v1";
+// オフラインでも最後に取得したデータを表示するための最小サービスワーカー（単価くらべノート 日本版 v2）
+var CACHE = "tanka-kurabe-jp-v2";
 var ASSETS = [
   "./", "./index.html", "./style.css", "./app.js", "./manifest.json", "./data/items.json",
-  "./images/water.webp", "./images/cider.webp", "./images/tissue.webp", "./images/dishsoap.webp",
-  "./images/laundry.webp", "./images/wrap.webp", "./images/ramen.webp", "./images/rice.webp", "./images/toilet.webp",
+  "./images/water.webp", "./images/cider.webp", "./images/suntorywater.webp", "./images/colazero.webp",
+  "./images/mugicha.webp", "./images/jurokucha.webp", "./images/afternoontea.webp", "./images/pocari.webp",
+  "./images/tissue.webp", "./images/dishsoap.webp", "./images/laundry.webp", "./images/wrap.webp",
+  "./images/toilet.webp", "./images/gelball.webp", "./images/toothpaste.webp", "./images/ziploc.webp",
+  "./images/ramen.webp", "./images/rice.webp", "./images/seafood.webp", "./images/donbei.webp",
+  "./images/ajinomoto.webp", "./images/canolaoil.webp", "./images/seachicken.webp", "./images/spam.webp",
   "./icons/icon-192.png", "./icons/icon-512.png"
 ];
 
