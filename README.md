@@ -12,7 +12,8 @@ Amazon.co.jp と楽天市場の日用品・食品を、同じ量（100ml・100g�
 index.html        … 画面（lang="ja"）
 style.css         … 配色・レイアウト＋日本語版の追加スタイル
 app.js            … 単価計算・並び替え・フィルター・コピー・詳細アコーディオン
-manifest.json / sw.js（キャッシュ tanka-kurabe-jp-v2）
+manifest.json / sw.js（キャッシュ tanka-kurabe-jp-v3）
+robots.txt / sitemap.xml … 検索エンジン向け（SEO）
 data/items.json   … 24品目・Amazon.co.jp ⇄ 楽天市場の価格（確認時刻・出典つき）
 images/*.webp     … 512×512 商品イメージ（24点）
 icons/            … PWA アイコン（¥マーク・192/512）
@@ -49,6 +50,7 @@ icons/            … PWA アイコン（¥マーク・192/512）
 - **「最安値」表現なし**：サイト上に「最安値」「最高」「No.1」「絶対」等の断定語は使わず、「比較時点で安い方」「節約」「参考価格」「確認時点の目安」で統一。
 - **変動注記**：「※ 価格は確認時点（2027-01-01 21時台 JST）の目安です」「価格・在庫・送料は変わることがあります」「当サイトは比較時点で安い方を示すもので、価格の安さを保証するものではありません」で固定。
 - **画像**：「※ 商品画像はイメージです」をフッターと各商品の詳細に表示。商品イメージは 512×512 WebP（無ブランドの生成イメージ）。
+- **SEO**：`robots.txt`、`sitemap.xml`、`index.html` の `meta description`・`canonical`・Open Graph（`og:title`・`og:description`・`og:url`・`og:type`）を整備。禁止語（最安値・最高・No.1・絶対）は使っていない。
 
 ## ローカルで見る
 
