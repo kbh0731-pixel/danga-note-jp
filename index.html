@@ -25,6 +25,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .foot .legal-links { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin: 8px 0 2px; font-size: 10.5px; }
+    .foot .legal-links a { color: var(--muted); font-weight: 700; text-decoration: none; padding: 2px 0; }
+    .foot .legal-links a:hover { color: var(--navy); text-decoration: underline; }
+    .foot .legal-links .sep { color: var(--faint); }
+  </style>
 </head>
 <body>
   <header class="topbar" id="topbar">
@@ -73,6 +79,9 @@
       <p class="source" id="sources"></p>
       <p class="image-notice" id="image-notice">※ 商品画像はイメージです。</p>
       <p class="copyright">© 2027 単価くらべノート（仮称）・日本円（¥）表示</p>
+      <nav class="legal-links" aria-label="サイト情報">
+        <a href="about.html">このサイトについて</a><span class="sep" aria-hidden="true">·</span><a href="privacy.html">プライバシーポリシー</a>
+      </nav>
     </footer>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
