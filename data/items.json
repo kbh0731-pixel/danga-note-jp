@@ -2,16 +2,16 @@
   "meta": {
     "service_name": "単価くらべノート",
     "subtitle": "同じ量で比べて、本当に安い方だけ。",
-    "updated_at": "2027-01-01T21:52:00+09:00",
-    "updated_label": "2027-01-01 21:52（JST）",
+    "updated_at": "2027-01-02T03:35:00+09:00",
+    "updated_label": "2027-01-02 03:35（JST）",
     "image_notice": "※ 商品画像はイメージです。実際の商品のパッケージ・デザインとは異なる場合があります。",
     "price_rule": "単価は「商品価格＋送料」（税込）を内容量でわり算して計算しました。送料無料の表示がある出品は送料0円、送料の記載がある出品は加算しています。定期おトク便・クーポン・ポイント還元は含みません。Amazon.co.jp の送料は、商品ページに無料配送（FREE delivery）の記載を確認できたものだけを0円とし、確認できないものは送料別として扱っています。 送料が確認できない出品や、容量・仕様が異なる出品は比較対象から外しています。",
-    "disclaimer": "※ 価格は確認時点（2027-01-01 21時台 JST）の目安です。価格・在庫・送料は変わることがあります。ご購入前に販売ページで最新の価格と条件をご確認ください。当サイトは比較時点で安い方を示すもので、価格の安さを保証するものではありません。",
+    "disclaimer": "※ 価格は確認時点（2027-01-02 3時台 JST）の目安です。価格・在庫・送料は変わることがあります。ご購入前に販売ページで最新の価格と条件をご確認ください。当サイトは比較時点で安い方を示すもので、価格の安さを保証するものではありません。",
     "affiliate_status": "アフィリエイト参加予定・購入リンク準備中",
     "pr_notice": "当サイトはアフィリエイト広告（PR）を含む予定の比較ページです。",
     "affiliate_note": "現在は提携前のため、購入リンクは準備中です。表示しているリンクは価格確認に使った公開ページ（Amazon.co.jp／楽天市場）へのリンクです。",
     "disclosure": "当サイトはアフィリエイトプログラム（Amazonアソシエイト・楽天アフィリエイト・iHerb・AliExpress等）に参加予定です。適格販売により収入を得る場合があります。",
-    "sources": "価格の出典：Amazon.co.jp の商品ページ（各カードの「詳細」にあるリンク）、楽天市場の検索結果ページ（送料無料・または送料込みの表示）、価格.com の集計ページ。確認日時は 2027-01-01（JST）。"
+    "sources": "価格の出典：Amazon.co.jp の商品ページ（各カードの「詳細」にあるリンク）、楽天市場の検索結果ページ（送料無料・または送料込みの表示）、価格.com の集計ページ。確認日時は 2027-01-02（JST）。"
   },
   "categories": [
     {
@@ -265,6 +265,35 @@
       }
     },
     {
+      "id": "rakunou-aso-milk-1000-6",
+      "category": "drink",
+      "title": "らくのうマザーズ 大阿蘇牛乳 常温保存 1000ml×6本（ロングライフ）",
+      "short": "大阿蘇牛乳 1000ml×6本",
+      "image": "images/milk.webp",
+      "total": 6000,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "らくのうマザーズ LL 大阿蘇牛乳 1000ml×6本（ケース販売）",
+        "price": 2460,
+        "shipping": 0,
+        "shop": "プラスイン（Amazonマーケットプレイス）",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B004S9ITPW",
+        "source_note": "Amazon.co.jp マーケットプレイス出品（Ships from the seller・在庫あり、税込・12%OFF表示）。ページに「FREE delivery Wednesday, January 6」表示。100gあたり38円表示。同じ出品者の別ASIN（B06XCFD1BM）は2,480円で、より安いB004S9ITPWを採用。12本セット 4,480円（1本373円）は本数が違うため比較から除外。"
+      },
+      "rakuten": {
+        "name": "らくのうマザーズ 大阿蘇牛乳 1L紙パック（6本入り1ケース）1000ml 常温保存可能 ロングライフ",
+        "price": 2332,
+        "shipping": 0,
+        "shop": "あぶらじんビバレッジ楽天市場店",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E7%89%9B%E4%B9%B3%201000ml%206%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、同一6本セットのうち最も安く表示された出品（地域限定・4〜14日で発送）。プラスイン 2,480円（送料無料）、同店の24本 8,115円・12本 4,341円は本数が違うため比較から除外。あぶらじん楽天市場店 1,749円は送料別表記で送料額を確認できず比較から除外。"
+      }
+    },
+    {
       "id": "elleair-tissue-5",
       "category": "care",
       "title": "エリエール コットンフィールティシュー 150組（300枚）×5箱",
@@ -497,6 +526,180 @@
       }
     },
     {
+      "id": "merit-shampoo-1800",
+      "category": "care",
+      "title": "花王 メリット シャンプー つめかえ用 1800ml",
+      "short": "メリット シャンプー 1800ml",
+      "image": "images/shampoo.webp",
+      "total": 1800,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "メリット Merit シャンプー つめかえ用 1800ml",
+        "price": 1487,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B0DXN8DYPB",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1mlあたり1円表示。定期おトク便 1,338円は比較から除外。「リンスのいらないシャンプー」（別ASIN B0F1CJWKKK・1,770円）は別仕様のため比較から除外。"
+      },
+      "rakuten": {
+        "name": "メリット シャンプー つめかえ用 1800ml",
+        "price": 1476,
+        "shipping": 0,
+        "shop": "楽天24エクスプレス",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%20%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BC%20%E3%81%A4%E3%82%81%E3%81%8B%E3%81%88%201800ml/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、単品1800mlのうち最も安く表示された出品。ステラスター 1,740円（送料無料）、楽天24 コスメ館 1,650円＋送料400円＝2,050円、楽天24 1,650円＋送料770円＝2,420円。1800ml×2本 4,070円・×3個セット 3,970円・×4本 5,560円などは本数が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "bioreu-bodywash-1350",
+      "category": "care",
+      "title": "花王 ビオレu ボディウォッシュ さっぱりさらさら つめかえ用 1350ml",
+      "short": "ビオレu ボディウォッシュ 1350ml",
+      "image": "images/bodywash.webp",
+      "total": 1350,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "ビオレu 【大容量】ボディウォッシュ さっぱりさらさら つめかえ用 1350ml",
+        "price": 1720,
+        "shipping": 0,
+        "shop": "Amazon発送（マーケットプレイス）",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B07D39RPWF",
+        "source_note": "Amazon.co.jp マーケットプレイス出品（Ships from Amazon・在庫あり、税込）。ページに「FREE delivery」表示。1mlあたり1円表示。同じ1350mlの別出品（B0743GXHY6 1,350円）は在庫1点・出品者発送・うるおいしっとり/泡タイプ表記のため比較から除外。"
+      },
+      "rakuten": {
+        "name": "ビオレu ボディウォッシュ さっぱりさらさら つめかえ用 1350ml（栃木倉庫）",
+        "price": 1780,
+        "shipping": 0,
+        "shop": "S&Kグループ",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%83%93%E3%82%AA%E3%83%ACu%20%E3%83%9C%E3%83%87%E3%82%A3%E3%82%BD%E3%83%BC%E3%83%97%20%E3%81%A4%E3%82%81%E3%81%8B%E3%81%88%201350ml/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）。iiKaKaKu Style 982円＋送料650円＝1,632円、ウエルシア 1,034円＋送料500円＝1,534円はいずれも1.32L表記の別容量。コストホールストアの泡タイプ1.5L 1,890円、エンジェルローズの香りは別仕様のため比較から除外。1,600円（送料無料）の出品は出荷まで1週間以上かかる表記のため採用しなかった。"
+      }
+    },
+    {
+      "id": "kireikirei-foam-hand-450-2",
+      "category": "care",
+      "title": "ライオン キレイキレイ 薬用泡ハンドソープ シトラスフルーティの香り つめかえ用 450ml×2個",
+      "short": "キレイキレイ泡ハンドソープ 450×2",
+      "image": "images/handwash.webp",
+      "total": 900,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "キレイキレイ 薬用泡ハンドソープ シトラスフルーティの香り つめかえ用 450ml×2個",
+        "price": 624,
+        "shipping": 0,
+        "shop": "Amazon発送（マーケットプレイス）",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B0GZXDSXSK",
+        "source_note": "Ships from Amazon・在庫あり（税込・残りわずか表示）。ページに「FREE delivery」表示。1個あたり312円表示。液体ハンドソープ・増量475mlタイプ・本体ボトルは別仕様のため比較から除外。"
+      },
+      "rakuten": {
+        "name": "キレイキレイ 薬用泡ハンドソープ シトラスフルーティの香り 詰め替え用 大型サイズ 450mL 2個セット",
+        "price": 975,
+        "shipping": 0,
+        "shop": "みんなのお薬 楽天市場店",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%AC%E3%82%A4%E3%82%AD%E3%83%AC%E3%82%A4%20%E8%96%AC%E7%94%A8%E6%B3%A1%E3%83%8F%E3%83%B3%E3%83%89%E3%82%BD%E3%83%BC%E3%83%97%20%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9%E3%83%95%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%20450ml%202%E5%80%8B%E3%82%BB%E3%83%83%E3%83%88/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、同一2個セットのうち最も安く表示された出品。カマクラストアー 975円（送料無料・地域限定）、くらし屋 790円＋送料660円＝1,450円、フォーディア虹むすび 2,396円。1個 450ml の単品（楽天24 475円＋送料770円＝1,245円）・液体ハンドソープ・フルーツミックス475mlは別仕様・別数量のため比較から除外。"
+      }
+    },
+    {
+      "id": "clinica-toothbrush-6",
+      "category": "care",
+      "title": "ライオン クリニカ アドバンテージ ハブラシ 4列 超コンパクト ふつう 6本＋フロス1本",
+      "short": "クリニカ歯ブラシ 6本",
+      "image": "images/toothbrush.webp",
+      "total": 6,
+      "unit_base": "ea",
+      "unit_size": 1,
+      "unit_label": "1本あたり",
+      "amazon": {
+        "name": "クリニカ アドバンテージ ハブラシ 4列 超コンパクト ふつう 6本＋フロス付き（Amazon.co.jp限定）",
+        "price": 1475,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B0BRZK38N1",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込・6%OFF表示）。ページに「FREE delivery」表示。6本＋フロス1本のおまけ付き。1本あたり246円表示。定期おトク便 1,414円は比較から除外。やわらかめ 6本（B0BRZFXZRV・1,571円）は別仕様のため比較から除外。"
+      },
+      "rakuten": {
+        "name": "クリニカ アドバンテージ ハブラシ 4列 超コンパクト ふつう 6本セット",
+        "price": 1827,
+        "shipping": 770,
+        "shop": "楽天24",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%AA%E3%83%8B%E3%82%AB%20%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7/",
+        "source_note": "楽天24 1,827円＋送料770円＝2,597円（6本セット）。コスメボックス 5個セット 1,280円（送料無料）は3列タイプ、4列やわらかめ 5個セットも別仕様のため比較から除外。10本セット 2,820円（送料無料・楽天24）は本数が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "panasonic-aa-32",
+      "category": "care",
+      "title": "パナソニック 単3形アルカリ乾電池 32本パック LR6RJA/32S",
+      "short": "単3乾電池 32本パック",
+      "image": "images/battery.webp",
+      "total": 32,
+      "unit_base": "ea",
+      "unit_size": 1,
+      "unit_label": "1本あたり",
+      "amazon": {
+        "name": "パナソニック 単3形アルカリ乾電池 32本パック LR6RJA/32S【フラストレーションフリーパッケージ(FFP)】",
+        "price": 1919,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B00NPMBLF8",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。「FREE delivery」表示。4.2★2,558件・1K+ bought in past month。5年保存対応のシュリンク包装。20本パック（1,127円）・エボルタNEO 20本は本数・品番が違うため比較から除外。"
+      },
+      "rakuten": {
+        "name": "パナソニック 単3形アルカリ乾電池 32本パック LR6RJA/32S【フラストレーションフリーパッケージ(FFP)】",
+        "price": 2280,
+        "shipping": 0,
+        "shop": "おかげさま本舗",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%20%E5%8D%983%E5%BD%A2%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA%E4%B9%BE%E9%9B%BB%E6%B1%A0%2032%E6%9C%AC/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で同一32本パックの最も安い出品。GR ONLINE STORE 2,360円、Mano Angel 2,430円、いぶきショップ 2,450円。単4形 32本（1,929円）・エボルタNEO 30本（2,987円）は別品番・別容量のため比較から除外。"
+      }
+    },
+    {
+      "id": "febreze-w370",
+      "category": "care",
+      "title": "P&G ファブリーズ W除菌＋消臭 無香料 本体 370ml",
+      "short": "ファブリーズ 370ml",
+      "image": "images/febreeze.webp",
+      "total": 370,
+      "unit_base": "ml",
+      "unit_size": 100,
+      "unit_label": "100mlあたり",
+      "amazon": {
+        "name": "ファブリーズ W除菌＋消臭 衣類・布製品用 無香料 本体 370ml",
+        "price": 328,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B0DQXND1QS",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。2K+ bought in past month。定期おトク便 295円は比較から除外。ほのかな緑茶の香り 370ml（426円）・2本セット（656円）は香り・数量が違うため比較から除外。"
+      },
+      "rakuten": {
+        "name": "P&G ファブリーズ W除菌＋消臭 本体 370mL（香りが残らないタイプ）",
+        "price": 656,
+        "shipping": 0,
+        "shop": "Kurasia Palette",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%20%E3%83%80%E3%83%96%E3%83%AB%E9%99%A4%E8%8F%8C%20370ml/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で、同一本体370mlのうち最も安く表示された出品。くらしの燕彩館 667円（送料無料）、NicoBase 667円（送料無料・1人5点まで）、ぱーそなるたのめーる 459円＋送料770円＝1,229円、ホームセンターセブン 534円＋送料800円＝1,334円。3個セット 1,941円（1個647円）・6個セット 3,881円は数量が違うため比較から除外。"
+      }
+    },
+    {
       "id": "cupnoodle-20",
       "category": "kitchen",
       "title": "日清 カップヌードル 78g×20食",
@@ -726,6 +929,35 @@
         "checked_at": "2027-01-01 21:40",
         "source_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%83%91%E3%83%A0%20%E6%B8%9B%E5%A1%A9%20340g%206%E7%BC%B6/",
         "source_note": "楽天市場の検索結果（送料無料の表示）でいちばん安く表示された同一容量の出品。1個あたり666円表示。泡盛通販泡盛商店 4,100円、沖縄お土産通販かまどおばぁの店 4,100円、ベイシア 6,800円。9缶・12缶・24缶セットは数量が違うため比較から除外。"
+      }
+    },
+    {
+      "id": "kadoya-sesameoil-600",
+      "category": "kitchen",
+      "title": "かどや製油 金印 純正ごま油 PET 600g",
+      "short": "かどや純正ごま油 600g",
+      "image": "images/sesameoil.webp",
+      "total": 600,
+      "unit_base": "g",
+      "unit_size": 100,
+      "unit_label": "100gあたり",
+      "amazon": {
+        "name": "かどや製油 金印 純正 ごま油 600g PETボトル",
+        "price": 1055,
+        "shipping": 0,
+        "shop": "Amazon.co.jp 直販",
+        "checked_at": "2027-01-02 03:20",
+        "source_url": "https://www.amazon.co.jp/dp/B01MRE9JS6",
+        "source_note": "Amazon.co.jp 販売・発送、在庫あり（税込）。ページに「FREE delivery」表示。1,055円/個表示。定期おトク便 1,002円・2本セット 2,110円（1本1,055円）は比較から除外。12本ケース 13,530円は本数が違うため比較から除外。"
+      },
+      "rakuten": {
+        "name": "かどや 金印 純正ごま油 PET 600g",
+        "price": 1204,
+        "shipping": 0,
+        "shop": "楽天24エクスプレス",
+        "checked_at": "2027-01-02 03:15",
+        "source_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8B%E3%81%A9%E3%82%84%20%E7%B4%94%E6%AD%A3%E3%81%94%E3%81%BE%E6%B2%B9%20600g/",
+        "source_note": "楽天市場の検索結果（送料無料の表示）で同一600gのうち最も安く表示された出品。楽天24 濃口 1,218円＋送料770円＝1,988円、楽天24 1,428円＋送料770円＝2,198円、シグナリージャパン 1,666円（送料無料）、アローズ 濃口 1,800円（送料無料）。銀印 濃口（別品番）・4本セット 4,485円・6本セット 5,832円は仕様・本数が違うため比較から除外。"
       }
     }
   ]
