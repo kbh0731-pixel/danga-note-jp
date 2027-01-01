@@ -120,6 +120,31 @@
   function shopLabel(key) { return key === "amazon" ? "Amazon.co.jp" : "楽天市場"; }
   function shopShort(key) { return key === "amazon" ? "アマゾン" : "楽天"; }
 
+  // ── 価格の再確認バッジ：最後の確認日から7日以上たつとカードに表示する ──
+  var STALE_DAYS = 7;
+  var STALE_TEXT = "要再確認";
+  var STALE_HINT = "最後の価格確認から7日以上経過しています。購入前に最新価格をご確認ください。";
+  function latestCheckedMs(shops) {
+    var latest = null;
+    for (var i = 0; i < shops.length; i++) {
+      var s = shops[i];
+      var m = s && s.checked_at ? /(\d{4})-(\d{2})-(\d{2})/.exec(String(s.checked_at)) : null;
+      if (!m) continue;
+      var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+      if (latest == null || t > latest) latest = t;
+    }
+    return latest;
+  }
+  function staleBadgeHtml(shops) {
+    var t = latestCheckedMs(shops);
+    if (t == null) return "";
+    var now = new Date();
+    var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    var days = Math.floor((today - t) / 86400000);
+    if (days < STALE_DAYS) return "";
+    return '<span class="stale-badge" role="note" title="' + esc(STALE_HINT) + '">⚠ ' + esc(STALE_TEXT) + "</span>";
+  }
+
   function calcLine(item, key, shop) {
     var unit = unitPrice(item, shop);
     var head;
@@ -233,15 +258,15 @@
 
     var checked = (item.amazon.checked_at || item.rakuten.checked_at || "");
     var micro = res.cheaper === "unknown"
-      ? "PR · 確認 " + esc(checked) + "（JST） · 送料未確認のため楽天の送料込み価格で表示 · 価格変動あり"
-      : "PR · 確認 " + esc(checked) + "（JST） · 税込・送料込みで換算 · 価格変動あり";
+      ? "PR · 確認 " + esc(checked) + "（JST） · 出典 Amazon.co.jp・楽天市場 · 送料未確認のため楽天の送料込み価格で表示 · 価格変動あり"
+      : "PR · 確認 " + esc(checked) + "（JST） · 出典 Amazon.co.jp・楽天市場 · 税込・送料込みで換算 · 価格変動あり";
 
     return (
       '<article class="item" id="item-' + sid + '" data-category="' + esc(item.category) + '">' +
         '<div class="item-main">' +
           '<div class="thumb"><img src="' + img + '" alt="' + esc(item.title) + ' のイメージ画像" width="88" height="88" loading="lazy" decoding="async"></div>' +
           '<div class="info">' +
-            '<div class="line1">' + line1 + "</div>" +
+            '<div class="line1">' + line1 + staleBadgeHtml([item.amazon, item.rakuten]) + "</div>" +
             '<h2 class="title">' + esc(item.title) + "</h2>" +
             '<div class="prices"><span class="now">' + mainPrice + "</span></div>" +
             '<div class="sub">' + unitHtml + otherHtml + "</div>" +
@@ -437,6 +462,194 @@
       });
     });
   }
+
+  // ── GA4 トラッキングヘルパー：window.DANGA_GA4_ID が空なら何も送らない ──
+  var SITE_COUNTRY = "jp";
+  var GA4 = (function () {
+    var id = "";
+    try { id = String(window.DANGA_GA4_ID || "").trim(); } catch (e) { id = ""; }
+    var valid = /^G-[A-Z0-9]{6,}$/.test(id) && !/X{4,}/.test(id);
+    var started = false;
+    function start() {
+      if (!valid || started) return;
+      started = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", id, { anonymize_ip: true, site_country: SITE_COUNTRY });
+    }
+    function track(name, params) {
+      if (!valid) return false;
+      start();
+      var data = {};
+      for (var k in (params || {})) { if (Object.prototype.hasOwnProperty.call(params, k)) data[k] = params[k]; }
+      data.site_country = SITE_COUNTRY;
+      try { window.gtag("event", name, data); } catch (e) {}
+      return true;
+    }
+    if (valid) start();
+    return { track: track, ready: function () { return valid; } };
+  })();
+  window.DANGA_TRACK = GA4.track;
+
+  function hostOf(href) {
+    try { return new URL(href, location.href).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
+  }
+  function storeFromLink(a) {
+    var shop = a.closest ? a.closest(".d-shop") : null;
+    var nameEl = shop ? shop.querySelector(".d-name") : null;
+    if (nameEl) {
+      if (/(^|\s)rakuten(\s|$)/.test(nameEl.className)) return "rakuten";
+      if (/(^|\s)amazon(\s|$)/.test(nameEl.className)) return "amazon";
+    }
+    var host = hostOf(a.getAttribute("href") || "");
+    if (/amazon/.test(host)) return "amazon";
+    if (/rakuten/.test(host)) return "rakuten";
+    return host;
+  }
+  function cardIdOf(el) {
+    var card = el.closest ? el.closest(".item") : null;
+    return card ? String(card.id || "").replace(/^item-/, "") : "";
+  }
+
+  // クリック委譲：外部リンク（提携・出典）・検索ウィジェット・計算ツール
+  document.addEventListener("click", function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var a = t.closest("a[href]");
+    if (a) {
+      var href = a.getAttribute("href") || "";
+      if (/^https?:\/\//.test(href)) {
+        GA4.track("outbound_affiliate_click", {
+          link_url: href,
+          link_domain: hostOf(href),
+          store: storeFromLink(a),
+          item_id: cardIdOf(a),
+          affiliate: a.getAttribute("data-affiliate") === "1" ? 1 : 0
+        });
+      }
+    }
+    var searchBtn = t.closest("[data-search]");
+    if (searchBtn) {
+      GA4.track("search_widget_click", { surface: "copy_search_button", item_id: cardIdOf(searchBtn), store: "amazon" });
+    } else if (t.closest("#search-widget")) {
+      GA4.track("search_widget_click", { surface: "search_widget", store: "amazon" });
+    }
+    if (t.closest("#calc-example")) GA4.track("calculator_use", { surface: "calculator", trigger: "example" });
+    else if (t.closest("#calc-reset")) GA4.track("calculator_use", { surface: "calculator", trigger: "reset" });
+    else if (t.closest("#calc-toggle")) GA4.track("calculator_use", { surface: "calculator", trigger: "toggle" });
+    else if (t.closest(".calc-unit")) GA4.track("calculator_use", { surface: "calculator", trigger: "unit" });
+  }, false);
+
+  var calcInputTimer = null;
+  document.addEventListener("input", function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest || !t.closest("#calc")) return;
+    clearTimeout(calcInputTimer);
+    calcInputTimer = setTimeout(function () {
+      GA4.track("calculator_use", { surface: "calculator", trigger: "input" });
+    }, 700);
+  });
+
+  // ── PWA インストール誘導スリムバナー（beforeinstallprompt / iOS Safari 案内） ──
+  (function () {
+    var banner = document.getElementById("pwa-banner");
+    if (!banner) return;
+    var DISMISS_KEY = "danga_pwa_dismissed_at";
+    var DISMISS_MS = 7 * 24 * 60 * 60 * 1000;
+    var standalone = false;
+    try {
+      standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+    } catch (e) {}
+    if (standalone) return;
+    var dismissed = 0;
+    try { dismissed = parseInt(window.localStorage.getItem(DISMISS_KEY) || "0", 10) || 0; } catch (e) {}
+    if (dismissed && (Date.now() - dismissed) < DISMISS_MS) return;
+
+    var textEl = document.getElementById("pwa-text");
+    var installBtn = document.getElementById("pwa-install");
+    var closeBtn = document.getElementById("pwa-close");
+    var deferred = null;
+    var shown = false;
+    var closed = false;
+    var iosText = banner.getAttribute("data-ios-text") || "";
+    var installText = banner.getAttribute("data-install-text") || "";
+    var inappText = banner.getAttribute("data-inapp-text") || "";
+    var ua = navigator.userAgent || "";
+    var isIOS = /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    var inApp = /instagram/i.test(ua) ? "instagram"
+      : /\bbarcelona\b/i.test(ua) ? "threads"
+      : /fbav|fban|fb_iab/i.test(ua) ? "facebook"
+      : /kakaotalk/i.test(ua) ? "kakaotalk"
+      : /naver\(inapp/i.test(ua) ? "naver_inapp" : "";
+    var isSafari = !inApp && isIOS && /safari/i.test(ua) && !/crios|fxios|chrome|edgios/i.test(ua);
+
+    function show(mode) {
+      if (shown || closed) return;
+      shown = true;
+      if (mode === "inapp") {
+        if (textEl) textEl.textContent = inappText;
+        if (installBtn) installBtn.hidden = true;
+      } else if (mode === "ios") {
+        if (textEl) textEl.textContent = iosText;
+        if (installBtn) installBtn.hidden = true;
+      } else {
+        if (textEl) textEl.textContent = installText;
+        if (installBtn) installBtn.hidden = false;
+      }
+      banner.removeAttribute("hidden");
+      document.body.classList.add("has-pwa-banner");
+      return true;
+    }
+    function hide() {
+      shown = false;
+      banner.setAttribute("hidden", "");
+      document.body.classList.remove("has-pwa-banner");
+    }
+
+    window.addEventListener("beforeinstallprompt", function (ev) {
+      ev.preventDefault();
+      deferred = ev;
+      show("install");
+    });
+    if (inApp) {
+      window.setTimeout(function () {
+        if (show("inapp")) GA4.track("pwa_inapp_notice_shown", { surface: "banner", app_browser: inApp });
+      }, 1200);
+    } else if (isSafari) window.setTimeout(function () { show("ios"); }, 1200);
+    window.addEventListener("appinstalled", function () {
+      GA4.track("pwa_installed", { surface: "banner" });
+      hide();
+      try { window.localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
+    });
+    if (installBtn) {
+      installBtn.addEventListener("click", function () {
+        GA4.track("pwa_install_prompt_click", { surface: "banner" });
+        if (!deferred) return;
+        var p = deferred;
+        deferred = null;
+        try {
+          p.prompt();
+          if (p.userChoice && p.userChoice.then) {
+            p.userChoice.then(function (choice) {
+              if (choice && choice.outcome === "accepted") hide();
+            });
+          }
+        } catch (e) {}
+      });
+    }
+    if (closeBtn) {
+      closeBtn.addEventListener("click", function () {
+        closed = true;
+        try { window.localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
+        hide();
+      });
+    }
+  })();
 
   fetch(DATA_URL)
     .then(function (r) { return r.json(); })
