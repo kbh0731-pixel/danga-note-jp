@@ -1,7 +1,7 @@
-// オフラインでも最後に取得したデータを表示するための最小サービスワーカー（単価くらべノート 日本版 v3）
-var CACHE = "tanka-kurabe-jp-v3";
+// オフラインでも最後に取得したデータを表示するための最小サービスワーカー（単価くらべノート 日本版 v4）
+var CACHE = "tanka-kurabe-jp-v4";
 var ASSETS = [
-  "./", "./index.html", "./style.css", "./app.js", "./manifest.json", "./data/items.json",
+  "./", "./index.html", "./style.css", "./calc.js", "./app.js", "./manifest.json", "./data/items.json",
   "./images/water.webp", "./images/cider.webp", "./images/suntorywater.webp", "./images/colazero.webp",
   "./images/mugicha.webp", "./images/jurokucha.webp", "./images/afternoontea.webp", "./images/pocari.webp",
   "./images/tissue.webp", "./images/dishsoap.webp", "./images/laundry.webp", "./images/wrap.webp",
